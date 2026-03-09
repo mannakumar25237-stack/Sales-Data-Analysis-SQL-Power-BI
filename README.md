@@ -4,8 +4,8 @@ Sales Data Analysis project Using SQL and PowerBI
 
 Sales Data Analysis Project
   Tools Used:
-  SQL
-  POWER BI
+  SQL,
+  POWER BI,
   MS EXCEL
 
   Insights:
